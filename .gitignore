@@ -1,8 +1,26 @@
+# OS
+.DS_Store
+
+# Node
 node_modules/
+npm-debug.log*
+
+# Env
 .env
 .env.local
 .env.production
+
+# Builds
 .next/
 dist/
 build/
+
+# Prisma
+backend/prisma/dev.db
+
+# Uploads
+backend/uploads/
+
+# Logs
+*.log
 
